@@ -17,17 +17,6 @@ Run `scripts/check.sh` before publishing. After merging a site release, fast-for
 the compatibility repository's `main` to the same commit and verify both Pages
 deployments. Synchronization is manual; keep the old JSON, CSV and page URLs working.
 
+## Status
 
-## Unlimited update · 2026-11-08
-
-The owner selected 무한초성 and deferred accepted-word sharing pending privacy
-review. The launch app must hard-disable collection and transport and hide its
-setting before these pages are published. The updated policy covers round-score
-metadata, explicit word reviews, and retained deletion markers. It preserves
-the previous policy's processing-basis text; this is technical reconciliation,
-not a new legal opinion. The Nov 5 policy is preserved as a dated page.
-
-Keep the legacy daily help while build 12 exists. The home page states that
-the unlimited app update is being prepared; TestFlight upload is not public
-App Store availability. Publish only after the native gate is verified and
-the owner approves publication.
+무한초성 is on the App Store: https://apps.apple.com/kr/app/id6829787196
